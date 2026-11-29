@@ -51,3 +51,11 @@ messageForm.addEventListener("submit", function(event) {
     messageList.appendChild(newMessage);
     messageForm.reset();
 });
+ event.preventDefault();
+    const usersName = event.target.usersName.value;
+    const usersEmail = event.target.usersEmail.value;
+    const usersMessage = event.target.usersMessage.value;
+    console.log(usersName);
+    console.log(usersEmail);
+    console.log(usersMessage);
+});
