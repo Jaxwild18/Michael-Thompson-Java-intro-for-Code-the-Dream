@@ -33,3 +33,6 @@
         font-size: 17px;
     }
 }
+#messages[hidden] {
+    display: none !important;
+}
