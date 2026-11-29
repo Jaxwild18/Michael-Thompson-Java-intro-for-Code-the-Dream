@@ -27,8 +27,6 @@ for (let i = 0; i < skills.length; i++) {
 }
 const messageForm = document.querySelector('[name="leave_message"]');
 messageForm.addEventListener("submit", function(event) {
-const messageForm = document.querySelector('[name="leave_message"]');
-messageForm.addEventListener("submit", function(event) {
     event.preventDefault();
     const usersName = event.target.usersName.value;
     const usersEmail = event.target.usersEmail.value;
