@@ -15,3 +15,21 @@
     flex: 1 1 150px;
     max-width: 200px;
 }
+@media (max-width: 600px) {
+    #message form {
+        width: 100%;
+    }
+
+    #message input,
+    #message textarea {
+        font-size: 16px;
+        padding: 14px;
+    }
+
+    #message button,
+    #messages button {
+        width: 100%;
+        min-height: 48px;
+        font-size: 17px;
+    }
+}
