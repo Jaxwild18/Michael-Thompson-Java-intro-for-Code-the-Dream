@@ -106,7 +106,11 @@ nav a {
 #connect {
     text-align: center;
 }
-#connect a {
-    display: inline-block;
-    margin: 8px;
+#connect ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
 }
