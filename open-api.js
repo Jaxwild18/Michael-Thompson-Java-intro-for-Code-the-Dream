@@ -1,15 +1,8 @@
-
-// Select the HTML elements
 const cityInput = document.querySelector("#city");
 const searchButton = document.querySelector("#search-city");
 const weatherButton = document.querySelector("#get-weather");
 const results = document.querySelector("#results");
-
-// Store the selected city's location
 let selectedLocation = null;
-
-
-// ENDPOINT 1: Search for a city
 searchButton.addEventListener("click", function() {
 
     const city = cityInput.value.trim();
@@ -73,8 +66,6 @@ searchButton.addEventListener("click", function() {
         });
 });
 
-
-// ENDPOINT 2: Get the weather forecast
 weatherButton.addEventListener("click", function() {
 
     if (selectedLocation === null) {
