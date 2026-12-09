@@ -9,4 +9,3 @@
 
 The Open API project uses the Open-Meteo API to retrieve city information and weather forecasts.
 
-No additional software or API key is required to view the project.
