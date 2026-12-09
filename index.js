@@ -67,11 +67,13 @@ messageForm.addEventListener("submit", function(event) {
     messageSection.hidden = false;
     messageForm.reset();
 });
-
 fetch("https://api.github.com/users/Jaxwild18/repos")
     .then(function(response) {
         return response.json();
     })
     .then(function(repositories) {
         console.log(repositories);
+    })
+    .catch(function(error) {
+        console.error("There was a problem loading the projects:", error);
     });
