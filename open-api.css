@@ -6,37 +6,60 @@ body {
     margin: 0;
     padding: 20px;
 }
-
 header {
     text-align: center;
     padding: 20px;
 }
 
-nav ul {
+nav {
     display: flex;
     justify-content: center;
-    list-style: none;
-    padding: 0;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px;
 }
 
 nav a {
-    color: white;
+    color: #38bdf8;
     text-decoration: none;
     font-weight: bold;
-}
-
-nav a:hover {
-    color: #38bdf8;
 }
 
 main {
     max-width: 900px;
     margin: auto;
+    text-align: center;
+}
+
+input {
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    background-color: #0284c7;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #0369a1;
 }
 
 #api-content {
     background-color: #1e293b;
     padding: 25px;
     border-radius: 10px;
+    margin-top: 25px;
 }
+
+#results p {
+    margin: 15px;
+}
+
