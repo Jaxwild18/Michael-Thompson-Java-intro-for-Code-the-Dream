@@ -19,13 +19,11 @@
     #message form {
         width: 100%;
     }
-
     #message input,
     #message textarea {
         font-size: 16px;
         padding: 14px;
     }
-
     #message button,
     #messages button {
         width: 100%;
@@ -35,4 +33,38 @@
 }
 #messages[hidden] {
     display: none !important;
+}
+#projects {
+    margin-top: 30px;
+}
+#projects ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+#projects li {
+    background-color: #1e293b;
+    color: white;
+    padding: 18px 20px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1 1 250px;
+    max-width: 350px;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+}
+@media (max-width: 600px) {
+    #projects ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+    #projects li {
+        width: 100%;
+        max-width: none;
+        padding: 16px;
+        font-size: 16px;
+    }
 }
