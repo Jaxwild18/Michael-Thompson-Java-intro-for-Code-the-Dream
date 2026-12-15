@@ -1,7 +1,6 @@
 * {
     box-sizing: border-box;
 }
-
 body {
     font-family: Arial, sans-serif;
     background: linear-gradient(135deg, #0f172a, #172554, #1e3a5f);
@@ -10,18 +9,15 @@ body {
     min-height: 100vh;
     padding: 40px 20px;
 }
-
 header {
     text-align: center;
     padding: 20px;
     margin-bottom: 35px;
 }
-
 header h1 {
     font-size: 32px;
     margin-bottom: 15px;
 }
-
 nav {
     display: flex;
     justify-content: center;
@@ -30,35 +26,29 @@ nav {
     gap: 15px;
     margin: 25px 0;
 }
-
 nav a {
     color: #7dd3fc;
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s ease;
 }
-
 nav a:hover {
     color: white;
 }
-
 main {
     max-width: 850px;
     margin: auto;
     text-align: center;
 }
-
 main > h2 {
     font-size: 26px;
     margin-bottom: 25px;
 }
-
 label {
     display: block;
     margin-bottom: 10px;
     font-weight: bold;
 }
-
 input {
     width: 100%;
     max-width: 350px;
@@ -70,12 +60,10 @@ input {
     font-size: 16px;
     outline: none;
 }
-
 input:focus {
     border-color: #38bdf8;
     box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
 }
-
 button {
     background: linear-gradient(135deg, #0284c7, #2563eb);
     color: white;
@@ -87,12 +75,10 @@ button {
     font-weight: bold;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-
 button:hover {
     transform: translateY(-3px);
     box-shadow: 0 6px 18px rgba(2, 132, 199, 0.35);
 }
-
 #api-content {
     background: rgba(30, 41, 59, 0.85);
     padding: 35px;
@@ -102,50 +88,39 @@ button:hover {
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
     min-height: 220px;
 }
-
 #api-content h2 {
     font-size: 24px;
     margin-top: 0;
     margin-bottom: 25px;
 }
-
 #results {
     line-height: 1.8;
 }
-
 #results h3 {
     font-size: 23px;
     color: #7dd3fc;
 }
-
 #results p {
     margin: 12px;
     font-size: 17px;
 }
-
 #results button {
     margin: 8px;
 }
-
 @media (max-width: 600px) {
     body {
         padding: 20px 12px;
     }
-
     header h1 {
         font-size: 25px;
     }
-
     #api-content {
         padding: 22px 15px;
     }
-
     nav {
         gap: 10px;
     }
-
     button {
         padding: 13px 16px;
     }
 }
-
