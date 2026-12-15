@@ -1,3 +1,6 @@
+// ==========================================
+// Footer & Copyright Section
+// ==========================================
 const body = document.querySelector("body");
 const newFooter = document.createElement("footer");
 body.appendChild(newFooter);
@@ -7,6 +10,9 @@ const footer = document.querySelector("footer");
 const copyright = document.createElement("p");
 copyright.innerHTML = `© ${thisYear} Michael Thompson`;
 footer.appendChild(copyright);
+// ==========================================
+// Skills Section
+// ==========================================
 const skills = [
     "JavaScript",
     "HTML",
@@ -25,11 +31,16 @@ for (let i = 0; i < skills.length; i++) {
     skill.innerText = skills[i];
     skillsList.appendChild(skill);
 }
+// ==========================================
+// Leave a Message Form & Messages List
+// ==========================================
 const messageSection = document.querySelector("#messages");
 const messageList = messageSection.querySelector("ul");
+// Hide the messages section initially when there are no messages
 if (messageList.children.length === 0) {
     messageSection.hidden = true;
 }
+// Create list item with clickable email link and message text
 const messageForm = document.querySelector('[name="leave_message"]');
 messageForm.addEventListener("submit", function(event) {
     event.preventDefault();
@@ -41,6 +52,7 @@ messageForm.addEventListener("submit", function(event) {
     console.log(usersMessage);
     const newMessage = document.createElement("li");
     newMessage.innerHTML = `<a href="mailto:${usersEmail}">${usersName}</a>: <span>${usersMessage}</span>`;
+    // Create Edit button to update message text
     const editButton = document.createElement("button");
     editButton.innerText = "Edit";
     editButton.setAttribute("type", "button");
@@ -51,6 +63,7 @@ messageForm.addEventListener("submit", function(event) {
             messageSpan.innerText = updatedMessage;
         }
     });
+    // Create Remove button to delete the message entry
     const removeButton = document.createElement("button");
     removeButton.innerText = "Remove";
     removeButton.setAttribute("type", "button");
@@ -64,9 +77,13 @@ messageForm.addEventListener("submit", function(event) {
     newMessage.appendChild(editButton);
     newMessage.appendChild(removeButton);
     messageList.appendChild(newMessage);
+    // Show the messages section and reset the form
     messageSection.hidden = false;
     messageForm.reset();
 });
+// ==========================================
+// GitHub Projects API Fetch
+// ==========================================
 fetch("https://api.github.com/users/Jaxwild18/repos")
     .then(function(response) {if (!response.ok) throw new Error(response.statusText);
         return response.json();
