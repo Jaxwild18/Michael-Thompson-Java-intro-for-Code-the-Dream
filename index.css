@@ -93,3 +93,12 @@ body {
     text-decoration: none;
     font-weight: bold;
 }
+/* Experience Cards */
+#experience li {
+    background-color: #1e293b;
+    color: white;
+    padding: 16px 20px;
+    border-radius: 8px;
+    flex: 1 1 280px;
+    line-height: 1.5;
+}
