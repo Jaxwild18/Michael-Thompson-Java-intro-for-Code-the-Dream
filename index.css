@@ -68,3 +68,24 @@
         font-size: 16px;
     }
 }
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+#experience ul,
+#connect ul,
+#messages ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+#projects li a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
